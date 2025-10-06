@@ -1,0 +1,17 @@
+<html>
+<head>
+<title> Поздравление с днем учителя </title>
+<style>
+body { text-align: center; }
+</style>
+</head>
+<body>
+<h1> Поздравляем с днем учителя!!!</h1>
+<p> желаем вам: </p>
+<p> здоровья, счастья, терпенья </p>
+<p> хорошую успеваемость вашим ученикам </p>
+<p> и удачи в этом учебном году!!! </p>
+</body>
+<iframe src="https://gifer.com/embed/Lzwt" width=480 height=270.423 frameBorder="0" allowFullScreen></iframe>
+<audio src="uu.mp3" controls autoplay loop> </audio>
+</html>
